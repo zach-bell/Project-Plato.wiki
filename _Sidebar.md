@@ -6,6 +6,7 @@
 ## Documentation
 [PLATO Proposal]()
 
+## Templates
 [Meeting Template]()
 
 [Sprint Template]()
