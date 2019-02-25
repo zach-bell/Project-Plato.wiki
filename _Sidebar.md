@@ -2,4 +2,4 @@
 
 [Home](https://github.com/zach-bell/Project-Plato/wiki)
 
-[Project Breakdown]()
+[PLATO Breakdown](https://github.com/zach-bell/Project-Plato/wiki/PLATO-Breakdown)
