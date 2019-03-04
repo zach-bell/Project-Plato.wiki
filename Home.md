@@ -9,4 +9,4 @@ With proper sanitation of input from users, web pages are able to protect their 
 
 <hr>
 
-*Project Developed by Jude Stockstill, Michael Mueller, Zach Bell*
+*Project Developed by Jude Stockstill, Michael Mueller, Zach Vanscoit*
